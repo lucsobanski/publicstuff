@@ -395,7 +395,7 @@ public class AADTokenBroker
 
     public static string RequestSSOCookie(string nonce)
     {
-        string payload = string.Format("{{\"call\": 2, \"payload\":\"https:\\/\\/login.microsoftonline.com\\/common\\/oatuh2\\/authorize?sso_nonce={0}\", \"correlationId\":\"\"}}", nonce);
+        string payload = string.Format("{{\"call\": 2, \"payload\":\"https:\\/\\/login.microsoftonline.com\\/common\\/oauth2\\/authorize?sso_nonce={0}\", \"correlationId\":\"\"}}", nonce);
         return SendToCloudAp(payload);
     }
 
